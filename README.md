@@ -4,9 +4,7 @@
 
 ## Motivation
 
-Voice is a native way to interact with AI. In a coding session, I can think out loud and give the agent the intent and constraints behind a change as they come to mind. Tools like Doubao Input, WeChat Keyboard, and Whisper-based dictation make that practical.
-
-Playback through the Mac's speakers can get picked up by the microphone and interfere with speech recognition. VoiceDuck lowers speaker volume automatically when the microphone becomes active and restores it after dictation.
+Voice is a native way to interact with AI. Dictation leaves your MacBook's speaker volume unchanged. VoiceDuck turns it down automatically when you start dictating.
 
 ## Usage
 
