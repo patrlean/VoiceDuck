@@ -1,14 +1,22 @@
-# VoiceDuck（语音降音）
+# VoiceDuck
 
-VoiceDuck 是一个 macOS 菜单栏工具。开始语音输入时，它会自动降低扬声器的音量，让正在播放的内容少打扰你。麦克风停用后，音量恢复到原来的水平。
+**English** · [简体中文](README.zh-CN.md)
 
-- 在菜单栏选择静音、12.5% 或 25% 作为语音输入时的音量上限。
-- 耳机保持原音量。如果设备识别有误，可以在「当前输出设备」里手动指定输出类型。
-- 通过 Core Audio 读取麦克风使用状态，无需录制或上传音频。
+## Motivation
 
-## 从源码构建
+When I code with AI, saying what I want to change is often faster than typing it. I use tools like Doubao Input, WeChat Keyboard, and Whisper-based dictation. But when my Mac is playing audio through its speakers, the microphone picks up some of that sound, which can get in the way of dictation. Turning the volume down before I speak and back up every time breaks the flow.
 
-需要 macOS 14.2 或更新版本，以及 Xcode 命令行工具。克隆仓库后，在项目根目录运行：
+I built VoiceDuck to handle that for me. It lives in the macOS menu bar, lowers speaker volume when the microphone becomes active, and restores it when I'm done. I can keep listening and speak up whenever I have something to tell my coding agent.
+
+## Usage
+
+- Choose mute, 12.5%, or 25% as the speaker volume limit while speaking.
+- VoiceDuck leaves headphone volume alone. If it misidentifies a device, set its type in the current output device menu.
+- VoiceDuck reads microphone activity through Core Audio. It does not record or upload audio.
+
+## Build from source
+
+Requires macOS 14.2 or later and the Xcode Command Line Tools. Clone the repository and run these commands from its root.
 
 ```sh
 build_dir="$(mktemp -d -t voiceduck)"
@@ -23,9 +31,9 @@ printf '%s\n' "$app"
 open "$app"
 ```
 
-## 测试
+## Test
 
-输出路由测试使用模拟音频设备，覆盖设备分类、降音期间切换输出和耳机音量保护。
+The routing test uses simulated audio devices to check device classification, switching outputs during a fade, and headphone volume protection.
 
 ```sh
 mkdir -p build
