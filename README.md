@@ -4,9 +4,9 @@
 
 ## Motivation
 
-When I code with AI, saying what I want to change is often faster than typing it. I use tools like Doubao Input, WeChat Keyboard, and Whisper-based dictation. But when my Mac is playing audio through its speakers, the microphone picks up some of that sound, which can get in the way of dictation. Turning the volume down before I speak and back up every time breaks the flow.
+Voice is a native way to interact with AI. In a coding session, I can think out loud and give the agent the intent and constraints behind a change as they come to mind. Tools like Doubao Input, WeChat Keyboard, and Whisper-based dictation make that practical.
 
-I built VoiceDuck to handle that for me. It lives in the macOS menu bar, lowers speaker volume when the microphone becomes active, and restores it when I'm done. I can keep listening and speak up whenever I have something to tell my coding agent.
+Playback through the Mac's speakers can get picked up by the microphone and interfere with speech recognition. VoiceDuck lowers speaker volume automatically when the microphone becomes active and restores it after dictation.
 
 ## Usage
 
